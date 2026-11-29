@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { PageHead } from '../components/Layout.jsx'
 import { fmtDate, useStore } from '../store.jsx'
 
-export const TYPES = ['Housing', 'Transport', 'Concern', 'Mentorship', 'Benefits', 'Profile', 'Hiring']
+export const TYPES = ['Housing', 'Transport', 'Concern', 'Mentorship', 'Profile', 'Hiring']
 const STATUS_CLASS = { Submitted: '', 'In review': 'w', 'Action taken': 'ok', Closed: 'p' }
 
 export default function Requests() {

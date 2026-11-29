@@ -9,7 +9,7 @@ export const COMPANIES = {
   gil: 'Godrej Industries / other group company',
 }
 export const STATUSES = ['Submitted', 'In review', 'Action taken', 'Closed']
-const PREFIX = { Housing: 'HS', Transport: 'TR', Concern: 'RC', Mentorship: 'MN', Profile: 'PR', Benefits: 'BN', Hiring: 'HR' }
+const PREFIX = { Housing: 'HS', Transport: 'TR', Concern: 'RC', Mentorship: 'MN', Hiring: 'HR' }
 
 const initial = { profile: { company: '', name: '', pronouns: '' }, requests: [], maturity: null, hiringChecklist: [] }
 

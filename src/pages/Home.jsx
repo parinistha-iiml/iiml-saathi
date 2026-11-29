@@ -22,7 +22,6 @@ const SERVICES = [
   ['mentorship', '/mentorship', 'Mentorship', 'A mentor or ally from across the group, and a path to leadership.'],
   ['benefits', '/benefits', 'Health and benefits', 'Gender-affirming care cover, and help using it.'],
   ['profile', '/profile', 'Name and profile', 'Your chosen name and pronouns on email, ID and systems.'],
-  ['policy', '/policy', 'Policy and law', 'Godrej commitments and the 2026 Amendment, in plain language.'],
 ]
 const KPIS = [
   ['Gender affirmation cover', '2018', 'Hormone therapy and surgery costs are covered.'],
@@ -46,7 +45,6 @@ export default function Home() {
             <p className="lead">Housing, safe commutes, a confidential way to raise concerns, inclusive hiring and mentorship, all in one place. Requests are tracked from submission to closure.</p>
             <div className="row">
               <Link className="btn" to="/profile">Set up your profile</Link>
-              <Link className="btn ghost" to="/policy">What the 2026 law means for you</Link>
             </div>
           </div>
           <RouteMap />
@@ -83,12 +81,6 @@ export default function Home() {
               </div>
             )}
           </div>
-          <aside className="card tint">
-            <h3>Policy update</h3>
-            <p>The Transgender Persons (Protection of Rights) Amendment Act, 2026 came into force on 25 May 2026. It changes how the government issues identity certificates. Its validity is being challenged in the Supreme Court.</p>
-            <p><b>Your Godrej benefits and workplace name do not depend on a certificate.</b></p>
-            <Link className="btn ghost" to="/policy">Read the summary</Link>
-          </aside>
         </div>
       </section>
 

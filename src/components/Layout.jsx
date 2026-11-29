@@ -4,7 +4,7 @@ import { COMPANIES, useStore } from '../store.jsx'
 
 const NAV = [
   ['/', 'Home'], ['/housing', 'Housing'], ['/transport', 'Transport'], ['/concern', 'Raise a concern'],
-  ['/careers', 'Careers'], ['/mentorship', 'Mentorship'], ['/benefits', 'Benefits'], ['/policy', 'Policy & law'],
+  ['/careers', 'Careers'], ['/mentorship', 'Mentorship'],
   ['/requests', 'My requests'], ['/hr', 'For HR'],
 ]
 
@@ -36,8 +36,8 @@ export default function Layout() {
         <div className="wrap">
           <div className="g4">
             <div><b style={{ color: 'var(--ink)' }}>Services</b><Link to="/housing">Housing</Link><Link to="/transport">Transport</Link><Link to="/concern">Raise a concern</Link><Link to="/mentorship">Mentorship</Link></div>
-            <div><b style={{ color: 'var(--ink)' }}>Work and wellbeing</b><Link to="/careers">Careers and hiring</Link><Link to="/benefits">Health and benefits</Link><Link to="/profile">Name and profile</Link></div>
-            <div><b style={{ color: 'var(--ink)' }}>Policy</b><Link to="/policy">Policy and law</Link><Link to="/maturity">Inclusion maturity card</Link><Link to="/about">About and sources</Link></div>
+            <div><b style={{ color: 'var(--ink)' }}>Work and wellbeing</b><Link to="/careers">Careers and hiring</Link><Link to="/profile">Name and profile</Link></div>
+            <div><Link to="/maturity">Inclusion maturity card</Link><Link to="/about">About and sources</Link></div>
             <div><b style={{ color: 'var(--ink)' }}>Track</b><Link to="/requests">My requests</Link><Link to="/hr">HR console</Link></div>
           </div>
           <p style={{ marginTop: 24 }}>

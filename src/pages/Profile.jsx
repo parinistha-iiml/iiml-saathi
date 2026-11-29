@@ -55,13 +55,11 @@ export default function Profile() {
           </form>
           <div>
             <h2>Your name, your pronouns</h2>
-            <p>Godrej's DEI head wrote in 2024 that official communication uses chosen names and pronouns, whatever the official documents say.</p>
-            <h3>Two separate things</h3>
             <div className="g2">
               <div className="card"><h4>Workplace practice</h4><p>Display name, email, ID card, pronouns and washrooms. Godrej sets this, and Saathi applies your choice. No source found says an employer is penalised for respecting it.</p></div>
               <div className="card"><h4>Legal records</h4><p>PF, tax and other statutory records follow government identity documents. The 2026 Amendment changed how those certificates are issued.</p></div>
             </div>
-            <p style={{ marginTop: 16 }}>Your legal name is kept only in payroll and statutory systems, and is seen by the fewest people possible. The 2019 Act limits how much personal data employers collect about trans employees.</p>
+            <p style={{ marginTop: 16 }}>Your legal name is kept only in payroll and statutory systems, and is seen by the fewest people possible.</p>
             <p className="src">Sources: Span magazine (2024); Transgender Persons (Protection of Rights) Act, 2019; ELP Law (April 2026).</p>
           </div>
         </div>
