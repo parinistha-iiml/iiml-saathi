@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 
 const STOPS = [
   ['Housing', '/housing'], ['Commute', '/transport'], ['Speak up', '/concern'], ['Join', '/careers'],
-  ['Grow', '/mentorship'], ['Health', '/benefits'], ['Profile', '/profile'],
+  ['Grow', '/mentorship'], ['Profile', '/profile'],
 ]
 
 export default function RouteMap() {

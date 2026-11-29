@@ -5,12 +5,11 @@ import { COMPANIES, useStore } from '../store.jsx'
 
 const BY_COMPANY = {
   gpl: [["A Room of One's Own", 'Single-occupancy accommodation', '/housing']],
-  gcpl: [['Gender-neutral washrooms', 'Two at Godrej One, Mumbai', '/benefits'], ['Chengalpattu hiring commitment', 'At least 5% LGBTQIA+ workforce', '/careers']],
-  gcap: [['Qnity', 'LGBTQIA+ employee resource group', '/mentorship'], ['All-gender restrooms', 'Across offices', '/benefits'], ['Housing loan for same-sex partners', 'Through Godrej Capital', '/housing']],
+  gcpl: [['Gender-neutral washrooms', 'Two at Godrej One, Mumbai', '/concern'], ['Chengalpattu hiring commitment', 'At least 5% LGBTQIA+ workforce', '/careers']],
+  gcap: [['Qnity', 'LGBTQIA+ employee resource group', '/mentorship'], ['All-gender restrooms', 'Across offices', '/concern'], ['Housing loan for same-sex partners', 'Through Godrej Capital', '/housing']],
   gil: [],
 }
 const GROUP_WIDE = [
-  ['Gender affirmation cover', 'Hormone therapy and surgery', '/benefits'],
   ['Chosen name and pronouns', 'In official communication', '/profile'],
   ['Gender-neutral anti-harassment policy', 'Covers all genders', '/concern'],
 ]
@@ -20,7 +19,6 @@ const SERVICES = [
   ['concern', '/concern', 'Raise a concern', 'Report bias or harassment, anonymously if you prefer.'],
   ['careers', '/careers', 'Careers and hiring', 'How Godrej hires inclusively, for applicants and hiring managers.'],
   ['mentorship', '/mentorship', 'Mentorship', 'A mentor or ally from across the group, and a path to leadership.'],
-  ['benefits', '/benefits', 'Health and benefits', 'Gender-affirming care cover, and help using it.'],
   ['profile', '/profile', 'Name and profile', 'Your chosen name and pronouns on email, ID and systems.'],
 ]
 const KPIS = [
