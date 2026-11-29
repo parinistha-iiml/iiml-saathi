@@ -1,4 +1,4 @@
-# Saathi: Godrej Inclusion Services (React)
+# Saathi: Improving Workplace Equity for Trans Employees
 
 A React + Vite version of the Saathi concept portal for trans employee inclusion at Godrej Industries Group.
 
